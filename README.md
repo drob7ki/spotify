@@ -1,0 +1,1 @@
+Na atividade criamos um projeto de app que seria o spotify no figma, começamos com 3 "páginas" de celular, início, login e tela principal (que seria página inicial com as músicas) e colocamos plugins e link nas páginas para que uma fosse para a outra quando fosse clicada
